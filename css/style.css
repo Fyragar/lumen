@@ -15,9 +15,8 @@
     box-sizing: border-box;
 }
 
-header{
+.header{
     box-shadow:0 1px 15px #451D0018;
-    
 }
 
 .container{
@@ -29,7 +28,10 @@ header{
     flex-direction:row;
     display: flex;
     justify-content: space-between;
-    padding: 20px;
+    align-items: center;
+    padding: 20px 100px;
+    max-width: 1440px;
+    height: 117px;
 }
 
 .header__mainmenu ul{
@@ -40,6 +42,22 @@ header{
     list-style: none;
 }
     
+.header__title{
+    color: #FF7931;
+    font-weight: bold;
+    font-size: 64px;
+}
+
+.mainmenu__link{
+    color: #1A0B00;
+    text-decoration: none;
+}
+
+.catalog__container{
+    flex-direction:row;
+    display: flex;
+}
+
 body{
     height: 100vh;
     flex-direction: column;
